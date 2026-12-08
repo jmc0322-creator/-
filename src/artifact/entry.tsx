@@ -22,8 +22,8 @@ const ROUTES: Record<AppPath, () => ReactNode> = {
 
 const toHash = (p: AppPath) => (p === "/" ? "#home" : `#${p.slice(1)}`);
 const fromHash = (): AppPath => {
-  const p = `/${location.hash.replace(/^#/, "")}` as AppPath;
-  return p in ROUTES && p !== "/home" ? p : "/";
+  const p = `/${location.hash.replace(/^#/, "")}`;
+  return p in ROUTES ? (p as AppPath) : "/";
 };
 
 const nav: NavApi = {
