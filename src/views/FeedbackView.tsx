@@ -76,7 +76,7 @@ export function FeedbackView() {
           <span className="text-sm font-semibold">신청이 완료됐어요</span>
         </div>
         <h1 className="mt-2 text-xl font-bold tracking-tight">
-          {order.shipping.name}님의 GripFit 체험 키트
+          {order.shipping.name}님의 SHELLAB 체험 키트
         </h1>
         <p className="num mt-1 text-xs text-muted">
           신청번호 {order.id} · {created.getMonth() + 1}월 {created.getDate()}일 신청 · 목업 {mice.length}종 + 측정 시트

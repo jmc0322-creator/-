@@ -3,7 +3,7 @@
 import { Package } from "lucide-react";
 import { useGripFit } from "@/lib/store";
 import { AppLink, type AppPath } from "@/lib/nav";
-import { LogoMark } from "./Logo";
+import { LogoMark, Wordmark } from "./Logo";
 
 export function TopNav() {
   const kit = useGripFit((s) => s.kit);
@@ -22,15 +22,13 @@ export function TopNav() {
   return (
     <header className="sticky top-0 z-30 border-b border-line/70 bg-bg/80 backdrop-blur-md">
       <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-4">
-        <AppLink href="/" className="flex items-center gap-2 rounded-lg">
-          <LogoMark />
-          <span className="text-[17px] font-bold tracking-tight">
-            Grip<span className="text-volt">Fit</span>
-          </span>
+        <AppLink href="/" className="flex items-center gap-2.5 rounded-lg" aria-label="SHELLAB 쉘랩 홈">
+          <LogoMark className="h-7 w-7 text-white" />
+          <Wordmark withTagline />
         </AppLink>
         <AppLink
           href={kitHref}
-          className="flex h-9 items-center gap-1.5 rounded-full border border-line bg-surface px-3.5 text-sm font-medium transition hover:border-volt/50"
+          className="flex h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-line bg-surface px-3 text-[13px] font-medium sm:px-3.5 sm:text-sm transition hover:border-volt/50"
         >
           <Package className="h-4 w-4 text-volt" />
           내 체험 키트

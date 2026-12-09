@@ -35,8 +35,8 @@ const html = `<!DOCTYPE html>
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>GripFit 그립핏</title>
-<meta name="claude:search" content="GripFit is a dark esports-lab web app that diagnoses which gaming mouse fits your hand. You pick a grip style, measure hand length and width on a palm diagram, choose discomforts, games, aim style and budget, then get ranked mouse matches, add up to three free mock-up shells to a trial kit, fill a shipping form and rate the mock-ups. It resembles a product quiz and recommendation funnel." />
+<title>SHELLAB 쉘랩</title>
+<meta name="claude:search" content="SHELLAB is a dark esports-lab web app that diagnoses which gaming mouse fits your hand. You pick a grip style, measure hand length and width on a palm diagram, choose discomforts, games, aim style and budget, then get ranked mouse matches, add up to three free mock-up shells to a trial kit, fill a shipping form and rate the mock-ups. It resembles a product quiz and recommendation funnel." />
 <meta name="theme-color" content="#0B0D12" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <style>${css}</style>

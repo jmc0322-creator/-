@@ -70,7 +70,7 @@ export function LandingView() {
         <div className="card relative overflow-hidden p-5">
           <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-volt/10 blur-3xl" />
           <div className="mb-4 flex items-center justify-between">
-            <p className="text-sm font-semibold">GripFit 무료 체험 키트</p>
+            <p className="text-sm font-semibold">SHELLAB 무료 체험 키트</p>
             <span className="num rounded-full bg-volt/15 px-2 py-0.5 text-xs font-semibold text-volt">0원</span>
           </div>
           <div className="relative mb-4 grid grid-cols-3 gap-2 rounded-xl border border-line bg-bg/70 p-3">

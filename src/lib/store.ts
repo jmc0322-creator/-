@@ -65,7 +65,7 @@ export const useGripFit = create<GripFitState>()(
         const now = new Date();
         const stamp = `${now.getFullYear()}${String(now.getMonth() + 1).padStart(2, "0")}${String(now.getDate()).padStart(2, "0")}`;
         const order: Order = {
-          id: `GF-${stamp}-${Math.random().toString(36).slice(2, 6).toUpperCase()}`,
+          id: `SL-${stamp}-${Math.random().toString(36).slice(2, 6).toUpperCase()}`,
           createdAt: now.toISOString(),
           mouseIds: get().kit,
           shipping,

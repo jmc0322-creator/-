@@ -1,10 +1,24 @@
+/** SHELLAB 심볼: 좌우로 마주 본 두 개의 마우스 쉘 실루엣 */
 export function LogoMark({ className = "h-7 w-7" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 32 32" className={className} aria-hidden="true">
-      <rect x="1" y="1" width="30" height="30" rx="9" fill="#151922" stroke="#242A38" />
-      <path d="M16 6c-4.4 0-7 3.3-7 8.2v4.6C9 23.6 12 26 16 26s7-2.4 7-7.2v-4.6C23 9.3 20.4 6 16 6Z" fill="none" stroke="#C8FF00" strokeWidth="2" />
-      <path d="M16 6v6.5" stroke="#C8FF00" strokeWidth="2" strokeLinecap="round" />
-      <circle cx="16" cy="18.5" r="1.6" fill="#00E5FF" />
+    <svg viewBox="0 0 48 48" className={className} aria-hidden="true">
+      <g fill="none" stroke="currentColor" strokeWidth="3.2" strokeLinejoin="round">
+        <path d="M19 5 C7 12 7 36 19 43 C22 33 22 15 19 5 Z" />
+        <path d="M29 5 C41 12 41 36 29 43 C26 33 26 15 29 5 Z" />
+      </g>
     </svg>
+  );
+}
+
+export function Wordmark({ withTagline = false }: { withTagline?: boolean }) {
+  return (
+    <span className="flex flex-col leading-none">
+      <span className="text-[17px] font-extrabold tracking-[0.08em]">SHELLAB</span>
+      {withTagline && (
+        <span className="mt-1 hidden text-[9px] font-medium tracking-[0.14em] text-muted sm:block">
+          ESPORTS GEAR FITTING LAB
+        </span>
+      )}
+    </span>
   );
 }

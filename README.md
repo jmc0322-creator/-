@@ -1,4 +1,4 @@
-# GripFit (그립핏)
+# SHELLAB (쉘랩) · ESPORTS GEAR FITTING LAB
 
 이스포츠 게이머용 마우스 핏 진단 & 무료 목업 체험 키트 신청 웹앱.
 

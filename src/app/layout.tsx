@@ -3,7 +3,7 @@ import "./globals.css";
 import { Providers } from "./providers";
 
 export const metadata: Metadata = {
-  title: "GripFit 그립핏 · 내 손에 맞는 게이밍 마우스 핏 진단",
+  title: "SHELLAB 쉘랩 · ESPORTS GEAR FITTING LAB",
   description:
     "손 크기·그립·에임 성향으로 이스포츠 마우스 10종의 매칭률을 계산하고, 추천 마우스 실물 쉘 목업 3종을 7일 무료로 체험하세요.",
 };
